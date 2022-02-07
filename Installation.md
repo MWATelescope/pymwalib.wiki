@@ -51,15 +51,11 @@ $ python3 -m venv env
 $ source env/bin/activate
 (env)$ 
 ```
-* Install requirements
-```bash
-(env)$ pip install -r requirements.txt 
-```
 
 ### Build pymwalib
 * Run the setup.py to build the library
 ```bash
-(env)$ python setup.py install
+(env)$ pip install .
 ```
 
 ## 3. OR use Docker
@@ -77,7 +73,7 @@ $ docker build . -t pymwalib:latest
 
 ### Run the container
 One way to launch the container is to use docker run, for example:
-```
+```bash
 docker run --name my_pymwalib --volume=/host_data:/data --entrypoint="" --rm=true pymwalib:latest python /pymwalib/examples/print-context.py -m /data/1101503312.metafits /data/1101503312_20141201210818_gpubox01_00.fits /data/1101503312_20141201210818_gpubox02_00.fits 
 ```
 * This assumes /host_data is a directory on the machine running docker (host) containing the gpubox files and metafits for an observation. 
@@ -86,5 +82,6 @@ docker run --name my_pymwalib --volume=/host_data:/data --entrypoint="" --rm=tru
 * Run [pytest](https://docs.pytest.org) to execute all pymwalib tests.
 * Run one of the example scripts against an MWA observation (to download MWA Observations, please visit the [MWA ASVO](https://asvo.mwatelescope.org) data portal).
 ```bash
+(env)$ pip install pytest
 (env)$ python examples/print-context.py -m path_to_metafits.metafits path_to_gpuboxfile01.fits path_to_gpuboxfile02.fits ... 
 ```
