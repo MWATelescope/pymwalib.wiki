@@ -6,14 +6,14 @@
 ## Install mwalib
 * Download the relevant release from [MWATelescope/mwalib github releases](https://github.com/MWATelescope/mwalib/releases)
 ```bash
-$ wget https://github.com/MWATelescope/mwalib/releases/download/vX.Y.Z/libmwalib-X.Y.Z-linux_x86_64.tar.gz -O libmwalib-X.Y.Z-linux_x86_64.tar.gz 
+$ wget https://github.com/MWATelescope/mwalib/releases/download/vX.Y.Z/mwalib-vX.Y.Z-linux_x86_64.tar.gz -O mwalib-vX.Y.Z-linux_x86_64.tar.gz 
 ```
-* Create a directory and extract the libmwalib-X.Y.Z-linux_x86_64.tar.gz tarball file. 
+* Create a directory and extract the mwalib-vX.Y.Z-linux_x86_64.tar.gz tarball file. 
 (Where X.Y.Z is the relevant version number).
 
 ```bash
 $ mkdir -p mwalib
-$ tar -xvf libmwalib-X.Y.Z-linux_x86_64.tar.gz -C mwalib
+$ tar -xvf mwalib-vX.Y.Z-linux_x86_64.tar.gz -C mwalib
 ```
 * The next step can be done one of two ways:
   - A) Copy the header and library files into your system `/usr/local/include` and `/usr/local/lib` paths.
